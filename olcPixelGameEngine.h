@@ -832,7 +832,9 @@ namespace olc
 		Decal(olc::Sprite* spr, bool filter = false, bool clamp = true);
 		Decal(const uint32_t nExistingTextureResource, olc::Sprite* spr);
 		virtual ~Decal();
+		// Updates GPU texture from sprite
 		void Update();
+		// Updates sprite from GPU texture
 		void UpdateSprite();
 
 	public: // But dont touch
